@@ -1,0 +1,14 @@
+C:\ckodlar\Course\Service\bin\Debug\Service.dll
+C:\ckodlar\Course\Service\bin\Debug\Service.pdb
+C:\ckodlar\Course\Service\bin\Debug\Domain.dll
+C:\ckodlar\Course\Service\bin\Debug\Microsoft.Analytics.Interfaces.dll
+C:\ckodlar\Course\Service\bin\Debug\Microsoft.Analytics.Interfaces.Streaming.dll
+C:\ckodlar\Course\Service\bin\Debug\Microsoft.Analytics.Types.dll
+C:\ckodlar\Course\Service\bin\Debug\Repository.dll
+C:\ckodlar\Course\Service\bin\Debug\Domain.pdb
+C:\ckodlar\Course\Service\bin\Debug\Repository.pdb
+C:\ckodlar\Course\Service\obj\Debug\Service.csproj.AssemblyReference.cache
+C:\ckodlar\Course\Service\obj\Debug\Service.csproj.CoreCompileInputs.cache
+C:\ckodlar\Course\Service\obj\Debug\Service.csproj.Up2Date
+C:\ckodlar\Course\Service\obj\Debug\Service.dll
+C:\ckodlar\Course\Service\obj\Debug\Service.pdb

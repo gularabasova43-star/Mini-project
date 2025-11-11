@@ -1,0 +1,12 @@
+C:\ckodlar\Course\Repository\bin\Debug\Repository.dll
+C:\ckodlar\Course\Repository\bin\Debug\Repository.pdb
+C:\ckodlar\Course\Repository\bin\Debug\Domain.dll
+C:\ckodlar\Course\Repository\bin\Debug\Microsoft.Analytics.Interfaces.dll
+C:\ckodlar\Course\Repository\bin\Debug\Microsoft.Analytics.Interfaces.Streaming.dll
+C:\ckodlar\Course\Repository\bin\Debug\Microsoft.Analytics.Types.dll
+C:\ckodlar\Course\Repository\bin\Debug\Domain.pdb
+C:\ckodlar\Course\Repository\obj\Debug\Repository.csproj.AssemblyReference.cache
+C:\ckodlar\Course\Repository\obj\Debug\Repository.csproj.CoreCompileInputs.cache
+C:\ckodlar\Course\Repository\obj\Debug\Repository.csproj.Up2Date
+C:\ckodlar\Course\Repository\obj\Debug\Repository.dll
+C:\ckodlar\Course\Repository\obj\Debug\Repository.pdb
